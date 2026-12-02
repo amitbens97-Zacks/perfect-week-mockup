@@ -8,6 +8,8 @@ import { html, useState, useEffect, useRef, Icon, cx } from './lib.js';
 import { Logo } from './components.js';
 
 export const EMBED = new URLSearchParams(location.search).has('embed');
+// The phone frame opens the same demo user (?demo=football).
+const DEMO_Q = new URLSearchParams(location.search).get('demo') ? `&demo=${new URLSearchParams(location.search).get('demo')}` : '';
 
 const VIEW_KEY = 'flowbiz-pw-view';
 // One handoff per page, so the two mockups never pick up each other's state.
@@ -119,7 +121,7 @@ export function PhonePreview({ onSwitch, title = 'חדר התרגול' }) {
           <div class="absolute left-1/2 top-[22px] z-10 h-[26px] w-[110px] -translate-x-1/2 rounded-full bg-black/85" aria-hidden="true"></div>
           <iframe
             ref=${frame}
-            src=${`${location.pathname}?embed=1`}
+            src=${`${location.pathname}?embed=1${DEMO_Q}`}
             title="תצוגת מובייל"
             class="block h-full w-full rounded-[40px] border-0 bg-canvas"
           ></iframe>

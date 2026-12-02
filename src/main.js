@@ -7,7 +7,7 @@
 import { html, render, useState, useEffect, useRef, Icon, confetti, confettiBurst } from './lib.js';
 import { PartnerBubble, Progress, TopBar, BottomBar, Status, PrimaryButton, Button, Toast } from './components.js';
 import { EXPLAIN, ExplainButton, SharkTalk } from './explain.js';
-import { STEP, USER, DAYS, SCENARIOS, LAST_NUMS, FOLLOWUPS, VALUE, g } from './data.js';
+import { STEP, USER, DAYS, SCENARIOS, LAST_NUMS, FOLLOWUPS, VALUE, g, DEMO } from './data.js';
 import { eventsOf, followupsOf, postsOf, lastTasksOf, focusOf, defaultTasks, nextOption, placeBlocks, loadOf } from './calc.js';
 import { Opening, LastWeek, Followups, Numbers, Focus, Meeting, Tasks, Done } from './screens.js';
 import { WeekScreen } from './calendar.js';
@@ -146,6 +146,7 @@ function App({ view: shellView, onViewChange }) {
     if (s.scId !== 'full') q.set('scenario', s.scId);
     if (EMBED) q.set('embed', '1');
     if (params.get('user')) q.set('user', params.get('user'));
+    if (DEMO) q.set('demo', DEMO);
     history.replaceState(null, '', `${location.pathname}?${q}`);
     setUnread(true);
     document.querySelector('main')?.scrollTo(0, 0);

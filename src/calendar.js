@@ -7,13 +7,13 @@ import { Button } from './components.js';
 import { Sheet, inputCls, Tag } from './ui.js';
 import { TYPE } from './board.js';
 import { From } from './screens.js';
-import { DAYS, TODAY } from './data.js';
+import { DAYS, TODAY, EVENT_KIND_NAMES } from './data.js';
 import { hours, toMin } from './calc.js';
 
 const EVENT_KINDS = [
-  ['client', 'פגישת ליווי'],
-  ['sales', 'שיחת היכרות'],
-  ['group', 'סדנה'],
+  ['client', EVENT_KIND_NAMES.client],
+  ['sales', EVENT_KIND_NAMES.sales],
+  ['group', EVENT_KIND_NAMES.group],
   ['mentor', 'פגישת FlowBiz'],
   ['personal', 'אישי'],
   ['mine', 'משימה'],

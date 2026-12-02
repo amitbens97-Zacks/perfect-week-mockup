@@ -9,6 +9,9 @@
 // The demo business is a nutrition consultant: מיכל/מיכאל אברהם, "לאכול בשקט".
 // The end client is always "הוא" (third person), and the follow-up messages are in the user's voice.
 
+// ?demo=football swaps this file for data-football.js (see index.html).
+export const DEMO = null;
+
 export const PARTNER = { name: 'הכריש', role: 'השותף העסקי' };
 export const STEP = { name: 'צייר לי שבוע מושלם', sub: 'הטקס השבועי · כ-10 דקות', icon: 'calendar-range' };
 
@@ -85,6 +88,9 @@ export const WEEK_LABEL = '15-21 בנובמבר';
 export const LAST_WEEK_LABEL = '8-14 בנובמבר';
 // Work hours used to place the task blocks (Friday short, Saturday off).
 export const WORK = { start: 9 * 60, end: 18 * 60, fridayEnd: 13 * 60 };
+
+// What each kind of calendar event is called in the editor.
+export const EVENT_KIND_NAMES = { client: 'פגישת ליווי', sales: 'שיחת היכרות', group: 'סדנה' };
 
 // Calendar events (Google Calendar). kind: client (a session), sales (a discovery call),
 // group (the workshop), mentor (a FlowBiz meeting: opens the questions part), personal.
